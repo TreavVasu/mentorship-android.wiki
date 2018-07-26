@@ -1,4 +1,4 @@
-# Mentorship Backend
+# Mentorship Android
 
 * [Home](https://github.com/systers/mentorship-backend/wiki)
 * [About Systers](http://systers.io/)
