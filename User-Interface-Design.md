@@ -1,4 +1,4 @@
-# User Interface Design
+# Documentation related to UI Design
 
 In this page we present some UI Designs made for the Mentorship System application.
 
