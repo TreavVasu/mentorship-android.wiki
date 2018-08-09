@@ -1,0 +1,21 @@
+# User Interface Design
+
+In this page we present some UI Designs made for the Mentorship System application.
+
+## Second UI Design (High fidelity)
+
+This design was made in the beginning of 3º Coding Phase of GSoC 2018. This is more focused on the Android platform.
+This was designed by Isabel Costa and improved with community's continuous feedback
+
+Here's some links to external/internal resources:
+- [JustInMind Prototype](https://www.justinmind.com/usernote/tests/35756605/35766303/35777319/index.html).
+- [Google Drive folder with UI Designs](https://drive.google.com/open?id=1Nkhrxjbuh3_Z_rCww4Z2dQWgkCg7tiiZ)
+- [Issue #1 - Create Android application UI prototype](https://github.com/systers/mentorship-android/issues/1)
+- [Google Docs to document UI Prototype Feedback](https://docs.google.com/document/d/10B8Mr_ZgrfTVH3R1WPZTbDpMjloG9hJw-fcnE7o10mo)
+
+
+## First UI Design (Low fidelity)
+
+This design was implemented during the Application Phase and Community Bonding for GSoC 2018, by GSoC Student Isabel Costa.
+
+![First UI Design for Mentorship System from Isabel's GSoC Proposal](https://user-images.githubusercontent.com/11148726/43925196-86b1d020-9c1e-11e8-865d-5187d237688f.png)
