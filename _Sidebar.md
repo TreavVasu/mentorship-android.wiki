@@ -16,6 +16,7 @@
 * [App Documentation](https://docs.google.com/document/d/1RhYMjyd1yhAWarO7spRWOYm-KNgFsO9rNgO6ssnEC-o/edit?usp=sharing)
 * Concepts
     * [Mentorship Relation](Mentorship-Relation-Documentation)
+* [Future ideas](Future-ideas)
 
 **GSoC Students**
 
