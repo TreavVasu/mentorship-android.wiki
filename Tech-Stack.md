@@ -23,3 +23,6 @@ We considered using [flutter](https://flutter.io/) as a solution for the mobile 
 
 Nonetheless, the community had [a brief discussion about this](https://systers-opensource.slack.com/archives/CAE8QK41L/p1531508427000351) on [Systers Open Source Slack](http://systers.io/slack-systers-opensource/). The outcome of this was that using flutter was a good way to develop and iOS and Android version of the application at the same time and that this could be done in the future, for example on next open source programs (e.g.: Google Summer of Code).
 
+## Why use MVVM architecture?
+
+TODO TODO TODO
