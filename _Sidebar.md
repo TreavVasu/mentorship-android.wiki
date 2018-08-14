@@ -10,6 +10,8 @@
 
 * Project Requirements
 * Setup and Install
+    * [Fork, Clone and Remote](Fork%2C-Clone-%26-Remote)
+    * [Open project on Android Studio](Open-the-project-in-Android-Studio)
 * Database Design
 * [Tech Stack](Tech-Stack)
 * [User Interface Design](User-Interface-Design)
