@@ -12,11 +12,11 @@
 * Setup and Install
     * [Fork, Clone and Remote](Fork%2C-Clone-%26-Remote)
     * [Open project on Android Studio](Open-the-project-in-Android-Studio)
-* Database Design
 * [Tech Stack](Tech-Stack)
 * [User Interface Design](User-Interface-Design)
-* [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)
-* [App Documentation](https://docs.google.com/document/d/1RhYMjyd1yhAWarO7spRWOYm-KNgFsO9rNgO6ssnEC-o/edit?usp=sharing)
+* Initial Docs
+    * [Backend Documentation](https://docs.google.com/document/d/1qDTJK-ItAaek5ZBSLd4i8ShxLDcU5D2b4ZdIBTNxEJM/edit?usp=sharing)
+    * [App Documentation](https://docs.google.com/document/d/1RhYMjyd1yhAWarO7spRWOYm-KNgFsO9rNgO6ssnEC-o/edit?usp=sharing)
 * [Main Concepts](Main-Base-Concepts)
     * [Mentorship Relation](Mentorship-Relation-Documentation)
 * [Future ideas](Future-ideas)
