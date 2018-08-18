@@ -28,3 +28,11 @@ When a repository is cloned, it has a default remote named `origin` that points 
 
 `git remote add upstream https://github.com/systers/mentorship-android`
 
+You can check that the previous command worked by running `git remote -v`. You should see the following output:
+```
+$ git remote -v
+origin  https://github.com/YOUR_GITHUB_USER_NAME/mentorship-android (fetch)
+origin  https://github.com/YOUR_GITHUB_USER_NAME/mentorship-android (push)
+upstream        https://github.com/systers/mentorship-android.git (fetch)
+upstream        https://github.com/systers/mentorship-android.git (push)
+```
