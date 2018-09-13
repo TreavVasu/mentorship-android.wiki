@@ -1,6 +1,6 @@
 # Mentorship Android
 
-* [Home](https://github.com/systers/mentorship-backend/wiki)
+* [Home](https://github.com/systers/mentorship-android/wiki)
 * [About Systers](http://systers.io/)
 * [Getting Started](Getting-Started)
 * How to Contribute
