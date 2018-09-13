@@ -3,11 +3,11 @@ Welcome to the GHC 2018 Open Source Day Wiki page!
 Here's some information you might need for Open Source Day.
 
 ## What do I do before Open Source Day?
-1. Set up the development environment
-1. Look at these [Open Issues reserved for OSD](https://github.com/systers/mentorship-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22Program%3A+GHC+OSD%22)
+1. Set up the development environment.
+1. Look at [Available Issues](https://github.com/systers/mentorship-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22Program%3A+GHC+OSD%22).
 
 
-### 1. Setting up development environment
+### 1. Set up development environment
 
 We created three guides for this:
 - [Mac](https://drive.google.com/open?id=1ieChuUmMLoB9et9ngIiTHmg6-5B-pYnXTOZNsDw-Akk)
