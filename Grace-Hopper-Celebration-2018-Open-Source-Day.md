@@ -1,3 +1,28 @@
+Welcome to the GHC 2018 Open Source Day Wiki page!
+
+Here's some information you might need for Open Source Day.
+
 ## What do I do before Open Source Day?
-* Set up the development 
-* Look at these [Open Issues](https://github.com/systers/mentorship-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22Program%3A+GHC+OSD%22)  
+* Set up the development environment
+* Look at these [Open Issues reserved for OSD](https://github.com/systers/mentorship-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22Program%3A+GHC+OSD%22)
+
+
+### Setting up development environment
+
+We created three guides for this:
+- [Mac](https://drive.google.com/open?id=1ieChuUmMLoB9et9ngIiTHmg6-5B-pYnXTOZNsDw-Akk)
+- [Linux](https://drive.google.com/open?id=1aFcwscZMBTz6iwlJT1jKgTttmfeuedobVO3_N0g_CTc)
+- [Windows](https://drive.google.com/open?id=18g-CtA26f4LYp6Ch6vN3MsJpx078r4NR_vt-mcJRN9o)
+
+### Available Issues
+
+[All issues labeled with "Program: GHC OSD"](https://github.com/systers/mentorship-android/issues?q=is%3Aissue+is%3Aopen+label%3A%22Program%3A+GHC+OSD%22) are available to be worked on during Open Source Day.
+
+Aside from these issues we have other suggestions:
+- Do mock ups for a potetial Web Application version of the Mentorship System, you can find Android mock ups designs in [this issue](https://github.com/systers/mentorship-android/issues/1)
+
+We also have suggestions if you find time from your issue, to do other tasks and helping us at the same time. You can test our [backend](https://github.com/systers/mentorship-backend) and report bugs as issues. We have [some test cases](https://github.com/systers/mentorship-backend/wiki/Quality-Assurance) to help you understand what can be tested.
+
+## Contact us
+
+If you run into any problems, reach out in the [#mentorship-system](https://systers-opensource.slack.com/messages/CAE8QK41L/) channel in Slack. Also if you cannot access Slack contact us on our post during the event.
