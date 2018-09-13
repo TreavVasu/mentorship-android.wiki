@@ -25,4 +25,4 @@ We also have suggestions if you find time from your issue, to do other tasks and
 
 ## Contact us
 
-If you run into any problems, reach out in the [#mentorship-system](https://systers-opensource.slack.com/messages/CAE8QK41L/) channel in Slack. Also if you cannot access Slack contact us on our post during the event.
+If you run into any problems, reach out in the [#mentorship-system](https://systers-opensource.slack.com/messages/CAE8QK41L/) channel in Slack. Also if you cannot access Slack contact [maybellinb@anitab.org](mailto:maybellinb@anitab.org) on our post during the event.
