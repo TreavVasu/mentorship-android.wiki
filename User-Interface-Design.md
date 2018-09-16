@@ -7,7 +7,7 @@ This design was made at the beginning of 3º Coding Phase of GSoC 2018. This is 
 This was designed by Isabel Costa and improved with community's continuous feedback
 
 Here's some links to external/internal resources:
-- [JustInMind Prototype](https://www.justinmind.com/usernote/tests/35756605/35766303/35777319/index.html).
+- [JustInMind Prototype](https://www.justinmind.com/usernote/tests/36703747/36703769/36703774/index.html).
 - [Google Drive folder with UI Designs](https://drive.google.com/open?id=1Nkhrxjbuh3_Z_rCww4Z2dQWgkCg7tiiZ)
 - [Issue #1 - Create Android application UI prototype](https://github.com/systers/mentorship-android/issues/1)
 - [Google Docs to document UI Prototype Feedback](https://docs.google.com/document/d/10B8Mr_ZgrfTVH3R1WPZTbDpMjloG9hJw-fcnE7o10mo)
