@@ -9,7 +9,7 @@ Here's some information you might need for Open Source Day.
 
 ### 1. Learn more about the project.
 
-You can learn more through the [Home](https://github.com/systers/mentorship-android/wiki) page.
+You can learn more through the [Home](https://github.com/systers/mentorship-android/wiki) page of this repository.
 
 ### 2. Set up development environment
 
