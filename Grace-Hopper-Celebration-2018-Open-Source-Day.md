@@ -23,7 +23,7 @@ We created three guides for this:
 [All issues labeled with "Program: GHC OSD"](https://github.com/systers/mentorship-android/issues?q=is%3Aissue+is%3Aopen+label%3A%22Program%3A+GHC+OSD%22) are available to be worked on during Open Source Day.
 
 Aside from these issues we have other suggestions:
-- Do mock ups for a potetial Web Application version of the Mentorship System, you can find Android mock ups designs in [this issue](https://github.com/systers/mentorship-android/issues/1)
+- Do mock ups for a potetial Web Application version of the Mentorship System, you can find Android mock ups designs in [this issue](https://github.com/systers/mentorship-android/issues/1) or in this [Google Drive folder](https://drive.google.com/open?id=1Nkhrxjbuh3_Z_rCww4Z2dQWgkCg7tiiZ).
 
 We also have suggestions if you find time from your issue, to do other tasks and helping us at the same time. You can test our [backend](https://github.com/systers/mentorship-backend) and report bugs as issues. We have [some test cases](https://github.com/systers/mentorship-backend/wiki/Quality-Assurance) to help you understand what can be tested.
 
