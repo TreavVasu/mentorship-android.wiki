@@ -11,6 +11,8 @@ Here's some information you might need for Open Source Day.
 
 You can learn more through the [Home](https://github.com/systers/mentorship-android/wiki) page of this repository's Wiki.
 
+If you have an Android device, you can run it with this [development apk](https://github.com/systers/mentorship-android/blob/apk/app-debug.apk), and check what is currently done.
+
 ### 2. Set up development environment
 
 We created three guides for this:
