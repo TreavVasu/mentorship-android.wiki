@@ -6,6 +6,7 @@
 * How to Contribute
     * [Commit Message Style Guide](Commit-Message-Style-Guide)
     * [Test the Android app](How-to-test-the-application)
+
 **Documentation**
 
 * Project Requirements
