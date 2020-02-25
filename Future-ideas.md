@@ -1,5 +1,5 @@
 Here are some brainstormed ideas for the app, that may need more discussion with the community.
-If you want to implement one of this ideas feel free to start a discussion about this on [Systers Open Source Slack](http://systers.io/slack-systers-opensource/)!
+If you want to implement one of these ideas feel free to start a discussion about this on [AnitaB.org Open Source Zulip](https://anitab-org.zulipchat.com/)!
 
 | Idea                                                  | Description                                                                                                                                                                                                         |
 |-------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
