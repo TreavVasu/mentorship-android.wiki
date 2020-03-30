@@ -1,6 +1,8 @@
 This page presents some UI Designs made for the Mentorship System application.
 If you feel the UI Design can be improved and want to suggest something please discuss it with the community on [Systers Open Source Slack](http://systers.io/slack-systers-opensource/), we're always open to new ideas! Try to follow the [Material Design guidelines](https://material.io/design/) when suggesting improvements. 
 
+Do you have an Android device? Here's the link to the latest version of the app: [app-debug.apk](https://github.com/systers/mentorship-android/raw/apk/app-debug.apk)
+
 ## Current UI of the App
 
 _January 2020_
