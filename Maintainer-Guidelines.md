@@ -14,7 +14,7 @@ If they don't let them know about it: what is missing, what was disrespected?
 
 **TL;DR:**
 1. Select "Squash and Merge".
-2. Edit commit if necessary to follow standards and PR id.
+2. Edit commit if necessary to follow our [style guide](https://github.com/anitab-org/mentorship-backend/wiki/Commit-Message-Style-Guide) and leave the PR id in the message.
 
 **Long version:**
 
