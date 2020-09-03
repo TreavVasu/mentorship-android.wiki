@@ -17,7 +17,7 @@ For Testing on Emulator :
 - Now Open the project in Android Studio
 - Wait untill all background process are finished 
 - click the ADV button or click from already created devices in Android studio click 
-![advPress](https://github.com/TreavVasu/mentorship-android-wiki/blob/master/assets/openADV.png)
+[[images/openADV.png]]
 - For information on how to create an Emulator and Run it visit [Creating an ADV](https://developer.android.com/studio/run/managing-avds#createavd)
 - Now Run the Emulator you have created 
 [[images/ADVButtonPress.png]]
