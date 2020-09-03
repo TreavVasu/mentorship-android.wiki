@@ -1,24 +1,33 @@
-Every time a new commit is merged into the develop branch an apk is released in the apk branch.
+Every time a new commit is merged into the develop branch an apk is released in the apk branch.To Navigate to apk Branch see here : 
 
-
-[ScreenShot showing branch containing  that branch]
+![Branch chnage](https://github.com/TreavVasu/mentorship-android-wiki/blob/master/assets/branchOptionCrop.png)
 
 If you want to do manual testing on the application without setting up the development environment, you can download this app-debug.apk and install it on your Android device.
 
-[Screenshot of apk in github branch directory ]
+![apk-beanch](https://github.com/TreavVasu/mentorship-android-wiki/blob/master/assets/apkBranch.png)
+
+![apkInstall](https://github.com/TreavVasu/mentorship-android-wiki/blob/master/assets/apkInstallMain.png)
 
 For manually testing in physical device tick the option here :
-[Screenshot of Unknown install option ]
+![Screenshot of Unknown install option ](https://static.apkpure.com/www/static/imgs/unknown_sources.jpg)
+
+Now click the apk to install !
 
 For Testing on Emulator :
-(This page assumes you have already cloned the repository for more details navigate to [fork clone and start link]
 
 - Now Open the project in Android Studio
 - Wait untill all background process are finished 
--
-
-[Screenshot here for configurations]
--		
+- click the ADV button or click from already created devices in Android studio click 
+![advPress](https://github.com/TreavVasu/mentorship-android-wiki/blob/master/assets/openADV.png)
+- For information on how to create an Emulator and Run it visit [Creating an ADV](https://developer.android.com/studio/run/managing-avds#createavd)
+- Now Run the Emulator you have created 
+![RunADV](https://github.com/TreavVasu/mentorship-android-wiki/blob/master/assets/ADVButtonPress.png)
+- Navigate to the apk file downloaded 
+![apkAndEmulator](https://github.com/TreavVasu/mentorship-android-wiki/blob/master/assets/apkAndEmulator.png)
+- Drag and Drop the Apk file into the Emulator.
+- Now just look for the App in App tray and click to open.
+![gif](https://github.com/TreavVasu/mentorship-android-wiki/blob/master/assets/gifDemo.gif)
+- Now Test the app as required. :)
 
 If you want ideas of test cases to use when testing the mobile application business logic, you can check this set of Quality Assurance test casespage from systers/mentorship-backend repository.
 Resources: - Apk branch - app-debug.apk - Quality Assurance test cases
